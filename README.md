@@ -83,12 +83,6 @@ Designed an interactive dashboard with KPI cards, charts, and filters to analyze
 ### 6. Performance Analysis
 Compared productivity, task completion, quality scores, and performance classifications across departments and months.
 
-## Dashboard Preview
-
-The Power BI dashboard provides an overview of workforce performance through KPI cards, interactive filters, and multiple visualizations.
-
-![Employee Performance Dashboard](Dashboard/Employee_Performance_Dashboard.png)
-
 ## Key Performance Indicators (KPIs)
 
 The dashboard includes the following KPI cards:
